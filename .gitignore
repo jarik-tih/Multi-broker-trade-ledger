@@ -1,1 +1,11 @@
 .idea/
+*.iml
+
+.env
+.venv/
+
+data/*
+
+__pycache__/
+*.py[cod]
+*$py.class
