@@ -1,0 +1,15 @@
+broker,source_file,source_row,reason,details
+A,broker_a.csv,33,bad_date,Invalid Broker A date: '13/45/2026'
+C,broker_c.json,19,unparseable_number,Cannot parse number: '1O'
+A,broker_a.csv,45,non_positive_quantity,Invalid quantity: 0
+B,broker_b.csv,15,non_positive_price,Invalid price: -5
+B,broker_b.csv,40,unknown_currency,Unsupported currency: XYZ
+B,broker_b.csv,42,missing_ticker,Ticker is empty
+C,broker_c.json,24,bad_side,Unsupported side: HOLD
+A,broker_a.csv,8,duplicate,Trade matches an earlier kept trade
+A,broker_a.csv,43,duplicate,Trade matches an earlier kept trade
+A,broker_a.csv,49,duplicate,Trade matches an earlier kept trade
+C,broker_c.json,7,duplicate,Trade matches an earlier kept trade
+C,broker_c.json,9,duplicate,Trade matches an earlier kept trade
+C,broker_c.json,10,duplicate,Trade matches an earlier kept trade
+C,broker_c.json,13,sell_exceeds_holdings,Unmatched sell quantity: 20
